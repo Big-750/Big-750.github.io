@@ -8,6 +8,12 @@
 <audio id="musica" autoplay loop>
   <source src="Musica%20%20gifs%20y%20fondos/El%20cantar%20de%20la%20luna%20oscura%2001%2032kbps.wav" type="audio/wav">
 </audio>
+<script>
+document.addEventListener("click", function() {
+  var musica = document.getElementById("musica");
+  musica.play();
+}, { once: true });
+</script>
 <meta name="Microsoft Theme" content="none">
 </head>
 
